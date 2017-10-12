@@ -19,7 +19,7 @@ Also even though eventually there will be a mobile app for this, this applicatio
 
 ## Issues
 ### Technical Issues
-If you experience any technical issues it is preffered that you report them here on [github issues](../issues/), if for some reason this is not possible send an email to [Jenne van der Meer](mailto:j.vandermeer@lensmedia.nl) and in many other ways wich we can discus in through my email.
+If you experience any technical issues it is preffered that you report them here on [github issues](../issues/), if for some reason this is not possible send an email to [Jenne van der Meer](mailto:j.vandermeer@lensmedia.nl).
 
 ### Content Issues
 Issues about assessment content, availability and quality can also be reported here using [github issues](../issues/) or by contacting [Peter Somers](mailto:p.somers@lensmedia.nl).
