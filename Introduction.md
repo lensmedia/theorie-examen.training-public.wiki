@@ -1,4 +1,3 @@
-# Introduction
 The main purpose of this project is to provide an interface for requesting access and using it to interact with our assessment application.
 
 ## Project Sections
