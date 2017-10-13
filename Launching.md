@@ -27,13 +27,13 @@ The assessment argument has the value of the assessment ID you wish to play, the
 The token argument represents a valid token to be used.
 
 #### 3. Affiliate
-###### 3.1. Callbacks
+##### 3.1. Callbacks
 
 For affiliate we implemented callback urls, these URL's are used to guide the user back and log data.
 
 ###### 3.1.1. Analytics
 
-Once a user successfully completes his assessment analytics data (and [custom data](#data)) is sent back to this url. Note that [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) has to be enabled as it is posted from our domain (should always be `theorie-examen.training`) back to yours.
+Once a user successfully completes his assessment analytics data (and [custom data](#32-data)) is sent back to this url. Note that [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) has to be enabled as it is posted from our domain (should always be `theorie-examen.training`) back to yours.
 
 ###### 3.1.2. Success
 
@@ -43,9 +43,9 @@ When a user successfully finishes  and closes an assessment he is redirected to 
 
 If anything fails (authentication, error in our JS application, etc.) the user is redirected to this URL. This URL is also triggered when the analytics data POST on our side gets an error response code. However in a perfect world this page should never be visible, but if for some reason something does fail the user doesn't end up in an application with an error state.
 
-###### 3.2. Data
+##### 3.2. Data
 
-Additional data can be specified in this as array format. This data will be sent back along side with the [analytics data](#analytics) POST. This can be used to eg. track what analytics data belongs to what user, etc.
+Additional data can be specified in this as array format. This data will be sent back along side with the [analytics data](#311-analytics) POST. This can be used to eg. track what analytics data belongs to what user, etc.
 
 ##### 3.3. Stylesheets
 
