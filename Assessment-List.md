@@ -1,6 +1,6 @@
-[`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments)
-
 Returns a [paginated](pagination) array of all available assessments.
+
+[`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments)
 
 |||
 -|-
@@ -81,8 +81,8 @@ Property | Value type | Details
 -|-|-
 **id** | `int`
 **title** | `string`
-**description** | `string|null`
-**image** | `string|null` | An URL to a thumbnail image
+**description** | `string\|null`
+**image** | `string\|null` | An URL to a thumbnail image
 **categories** | `int[]` | An array of [category](assessment-categories) ID's (can be empty)
 **chapters** | `string[]` | An array of chapters in the assessment (can be empty)
 **locale** | `string` | ISO 639-1 format language (nl, en)
