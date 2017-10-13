@@ -5,9 +5,9 @@ Here is a list of the API end points that are accessible. Each of these have the
 _note: most of these are not required, because of that the most common are marked bold._
 
 - Assessments
-	- [**/v1/assessments**](assessment-list) &mdash; Shows a list of available assessments.
-	- [/v1/assessments/{id}](assessment-show) &mdash; Show a single assessment.
-	- [**/v1/assessments/categories**](assessment-categories) &mdash; A list of all possible categories we have assigned to various assessments.
+	- [**/v1/assessments**](assessments-list) &mdash; Shows a list of available assessments.
+	- [/v1/assessments/{id}](assessments-show) &mdash; Show a single assessment.
+	- [**/v1/assessments/categories**](assessments-categories) &mdash; A list of all possible categories we have assigned to various assessments.
 - Transactions
 	- [/v1/transactions](transactions-list) &mdash; Shows a list of previous transactions.
 	- [/v1/transactions/{id}](transactions-show) &mdash; Show a single transaction without their related tokens.
