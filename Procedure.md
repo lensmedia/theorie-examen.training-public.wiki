@@ -25,7 +25,3 @@ When a user decides to close the application (there is a specific exit button in
 ## Technical Implementations
 
 It would be great if this process was fully automated. Which is why our API exists, the following pages are mostly technical instructions and references on how to make this possible.
-
----
-
-#### [&laquo; Getting started](getting-started) |  [API &raquo;](api)
