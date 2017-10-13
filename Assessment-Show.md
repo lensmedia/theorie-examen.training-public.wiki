@@ -8,7 +8,7 @@ Method | `GET`
 Paginated | `No`
 Supports Filtering | `No`
 
-### Response
+## Response
 
 ```JavaScript
 {
@@ -38,9 +38,9 @@ Supports Filtering | `No`
 }
 ```
 
-### Models and Properties
+## Models and Properties
 
-#### Assessment
+### Assessment
 Property | Value type | Details
 -|-|-
 **id** | `int`
@@ -52,7 +52,7 @@ Property | Value type | Details
 **locale** | `string` | ISO 639-1 format language (nl, en)
 **audio** | `boolean` | True if this assessment contains audio (user can enable audio to read out text)
 
-### Notes
+## Notes
 
 - There are currently only assessments supporting `nl` locale.
 - Categories are not embedded but a full list can be retrieved see [assessment category](assessment-categories).
