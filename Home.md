@@ -17,4 +17,4 @@ Issues about assessment content, availability and quality can also be reported u
 
 ---
 
-#### [Getting started &raquo;](getting-started.md)
+#### [Getting started &raquo;](getting-started)
