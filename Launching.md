@@ -2,7 +2,7 @@ For reference and testing I have left one of my development [test page](https://
 
 This can be used with a valid token (2nd input) to launch a specific assessment. The page source is also how you as an affiliate would send a user from the affiliate side to our assessment playback page with all the data we need.
 
-In this document the possibilities of what is possible are outlined (this is also noted with comments in the source).
+In this document the possibilities are outlined (this is also noted with comments in the source).
 
 ### Launching an assessment
 
