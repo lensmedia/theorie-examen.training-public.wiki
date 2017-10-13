@@ -86,7 +86,3 @@ All in all an example of something you as an affiliate would use could look like
 	</form>
 </html>
 ```
-
----
-
-#### [&laquo; Procedure](procedure)
