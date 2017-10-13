@@ -25,7 +25,3 @@ Property | Value type
 ## Notes
 
 - A token with the [token state](token-states) STATE_USED also returns true as being valid. However this is only valid for the user that changed the [token state](token-states) to STATE_USED (see the page for details).
-
----
-
-#### [&laquo; Reference](reference)
