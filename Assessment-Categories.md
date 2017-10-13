@@ -61,7 +61,3 @@ Property | Value type | Details
 ## Notes
 
 - A single assessment can have multiple (or even no) categories assigned to it.
-
----
-
-#### [&laquo; Reference](reference)
