@@ -72,7 +72,3 @@ Property | Value type | Details
 **token** | `string` | A 32 character long hex string (a-f, 0-9).
 **state** | `int` | The [token state](token-states).
 **transaction** | `int` | Associated transaction ID.
-
----
-
-#### [&laquo; Reference](reference)
