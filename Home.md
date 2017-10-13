@@ -10,7 +10,7 @@ If you are a first time reader it is recommended to navigate this documentation 
 
 ### Technical Issues
 
-If you experience any technical issues it is preferred that you report them on our [GitHub issues](../issues). This is also the place for feature requests or anything else that seems out of place/ incorrect (including things in this documentation). If for some reason you are not able to use GitHub it is possible to send an email to [Jenne van der Meer](mailto:j.vandermeer@lensmedia.nl).
+If you experience any technical issues it is preferred that you report them using [GitHub issues](../issues). This is also the place for feature requests or anything else that seems out of place/ incorrect (including things in this documentation). If for some reason you are not able to use GitHub it is possible to send an email to [Jenne van der Meer](mailto:j.vandermeer@lensmedia.nl).
 
 ### Content Issues
 Issues about assessment content, availability and quality can also be reported using [GitHub issues](../issues) or by contacting [Peter Somers](mailto:p.somers@lensmedia.nl).
