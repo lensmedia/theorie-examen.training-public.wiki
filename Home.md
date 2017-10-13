@@ -2,6 +2,8 @@ The main purpose of the complete project is for end users to take assessments us
 
 This documentation is mainly for developers however the first few pages are useful for anyone who broadly would like to know how our system works, technical terms do pop up here and there though.
 
+Please use the sidebar (not the page list) to navigate through this wiki in the proper order.
+
 ## Issues
 
 ### Technical Issues
