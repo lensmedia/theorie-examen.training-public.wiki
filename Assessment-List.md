@@ -1,4 +1,4 @@
-## [`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments)
+[`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments)
 
 Returns a [paginated](pagination) array of all available assessments.
 
