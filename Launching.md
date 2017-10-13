@@ -1,0 +1,95 @@
+
+## Web test
+
+For reference and testing I have left one of my development [test page](https://theorie-examen.training/test) online.
+
+This can be used with a valid token (2nd input) to launch a specific assessment. The source is also how you as an affiliate would send a user from the affiliate side to our assessment playback page with all the data we need.
+
+In this document the possibilities of what is possible are outlined (this is also noted with comments in the source).
+
+### Launching an assessment
+
+To view our JS application you need a valid token, this can be generated in our [secured area](https://secured.theorie-examen.training) or through our API.
+
+The assessment is by ID, if you just want to test use the default value of 2 this one will always be available (even on developer/ test accounts). For now all assessments are also available to test accounts but this will be limited in the future.
+
+#### Options
+
+##### Action and method
+
+The form action is the assessment playback location and should be `https://theorie-examen.training`
+
+The form method can be both POST and GET however POST is prefered as it avoids tinkering with values in the address bar.
+
+##### 1. Assessment
+
+The assessment argument has the value of the assessment ID you wish to play, these [can be found using our API](api-assessment-list).
+
+##### 2. Token
+
+The token argument represents a valid token to be used.
+
+#### 3. Affiliate
+###### 3.1. Callbacks
+
+For affiliate we implemented callback urls, these URL's are used to guide the user back and log data.
+
+###### 3.1.1. Analytics
+
+Once a user successfully completes his assessment analytics data (and [custom data](#data)) is sent back to this url. Note that [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) has to be enabled as it is posted from our domain (should always be `theorie-examen.training`) back to yours.
+
+###### 3.1.2. Success
+
+When a user successfully finishes  and closes an assessment he is redirected to this URL.
+
+###### 3.1.3. Error
+
+If anything fails (authentication, error in our JS application, etc.) the user is redirected to this URL. This URL is also triggered when the analytics data POST on our side gets an error response code. However in a perfect world this page should never be visible, but if for some reason something does fail the user doesn't end up in an application with an error state.
+
+###### 3.2. Data
+
+Additional data can be specified in this as array format. This data will be sent back along side with the [analytics data](#analytics) POST. This can be used to eg. track what analytics data belongs to what user, etc.
+
+##### 3.3. Stylesheets
+
+Additional stylesheets can be loaded during the playback of our assessment. These can be used to override our styles. However note that the sheets are not developed with this in mind and some changes can be very tedious to do properly. But if there is a real need for this contact us and maybe we can work something out for sharing the original [Sass](http://sass-lang.com/) source files, or at least none minified versions of our css files.
+
+#### Example
+
+All in all an example of something you as an affiliate would use could look like:
+
+```HTML
+<html>
+	<form action="https://theorie-examen.training" method="POST">
+		<input type="hidden" name="assessment"
+			value="2" />
+
+		<input type="hidden" name="token"
+			value="a23a873f8547141bc7b0247b2c3ff448" />
+
+		<input type="hidden" name="affiliate[callback][analytics]"
+			value="http://my-affiliate-website.com/log-analytics" />
+
+		<input type="hidden" name="affiliate[callback][success]"
+			value="http://my-affiliate-website.com/assessment_success.html" />
+
+		<input type="hidden" name="affiliate[callback][error]"
+			value="http://my-affiliate-website.com/assessment_error.html" />
+
+		<input type="hidden" name="affiliate[data][user_id]"
+			value="42" />
+
+		<input type="hidden" name="affiliate[data][some_extra_custom_data]"
+			value="Life, the universe and everything." />
+
+		<input type="hidden" name="affiliate[stylesheets][]"
+			value="//my-affiliate-website.com/assets/assessment-style.css" />
+
+		<button>Begin</button>
+	</form>
+</html>
+```
+
+---
+
+#### [&laquo; Procedure](procedure)
