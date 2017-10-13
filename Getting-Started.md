@@ -15,7 +15,7 @@ Our secured section is, for the most part, a graphical representation of our API
 
 A REST API used to list assessments, request tokens, etc. These tokens are access codes required for a user to successfully run an assessment. The API tries to conform to the [hal+json draft](https://tools.ietf.org/html/draft-kelly-json-hal-08) specifications.
 
-This API can be used to fully automate the [playback procedure](procedure.md).
+This API can be used to fully automate the [playback procedure](procedure).
 
 _Details about how to use and work with our API can be found in our [API documentation](api)._
 
