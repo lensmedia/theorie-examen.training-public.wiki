@@ -51,7 +51,7 @@ Additional data can be specified in this as array format. This data will be sent
 
 Additional stylesheets can be loaded during the playback of our assessment. These can be used to override our styles. However note that the sheets are not developed with this in mind and some changes can be very tedious to do properly. But if there is a real need for this contact us and maybe we can work something out for sharing the original [Sass](http://sass-lang.com/) source files, or at least none minified versions of our css files.
 
-#### Example
+### Example
 
 All in all an example of something you as an affiliate would use could look like:
 
