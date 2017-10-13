@@ -1,6 +1,6 @@
-## [`https://api.theorie-examen.training/v1/transactions/generate/{amount}`](https://api.theorie-examen.training/v1/transactions/generate/{amount})
-
 Returns a new transaction with the specified amount of tokens. If no amount is specified ([`https://api.theorie-examen.training/v1/transactions/generate`](https://api.theorie-examen.training/v1/transactions/generate)) the default of 1 token is returned. Though this value is not set in stone so you might want to specify the amount anyways just to make it static.
+
+[`https://api.theorie-examen.training/v1/transactions/generate/{amount}`](https://api.theorie-examen.training/v1/transactions/generate/{amount})
 
 |||
 -|-
