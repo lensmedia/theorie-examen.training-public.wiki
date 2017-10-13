@@ -26,7 +26,3 @@ This is what we call the section where our assessments run its course, this happ
 The assessment playback application is completely javascript and is written with the use of jQuery. Therefore a minimum of IE9+ is required to run it. However, it is still recommended to use any of the self-updating browsers with the latest snuffs like Chrome, Firefox, etc. to run our application. But we strife and try to have the same browser support as what jQuery can run (see [jQuery browser support](https://jquery.com/browser-support/) for details). Although in some older IE versions there are a few confirmed CSS breaks.
 
 Also even though eventually there will be a mobile app for this, this application is a responsive design and should adapt to any device format. Including support for retina displays (higher resolution images).
-
----
-
-#### [&laquo; Introduction](home) | [Procedure &raquo;](procedure)
