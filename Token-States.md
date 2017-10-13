@@ -22,7 +22,3 @@ If a token is not invalidated after its been used there is a 2 hour grace period
 `const STATE_REMOVED = 8`
 
 If for some reason the token was forcibly removed on our end, as of now this should not show up at all. However it might find some use in future updates.
-
----
-
-#### [&laquo; Reference](reference.md)
