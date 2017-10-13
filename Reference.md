@@ -48,7 +48,3 @@ _A list of models and properties one can expect in the response._
 ### Notes
 
 _Extra important information about the content of the response._
-
----
-
-#### [&laquo; API](api)
