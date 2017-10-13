@@ -4,25 +4,25 @@ This can be used with a valid token (2nd input) to launch a specific assessment.
 
 In this document the possibilities are outlined (this is also noted with comments in the source).
 
-### Launching an assessment
+## Launching an assessment
 
 To view our JS application you need a valid token, this can be generated in our [secured area](https://secured.theorie-examen.training) or through our API.
 
 The assessment is by ID, if you just want to test use the default value of 2 this one will always be available (even on developer/ test accounts). For now all assessments are also available to test accounts but this will be limited in the future.
 
-#### Options
+### Options
 
-##### Action and method
+#### Action and method
 
 The form action is the assessment playback location and should be `https://theorie-examen.training`
 
 The form method can be both POST and GET however POST is prefered as it avoids tinkering with values in the address bar.
 
-##### 1. Assessment
+#### 1. Assessment
 
 The assessment argument has the value of the assessment ID you wish to play, these [can be found using our API](assessment-list).
 
-##### 2. Token
+#### 2. Token
 
 The token argument represents a valid token to be used.
 
