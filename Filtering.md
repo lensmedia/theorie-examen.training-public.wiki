@@ -28,7 +28,3 @@ Filtering for nested properties/ through arrays is not possible yet. But this is
 
 ### Null and boolean properties
 To match null and boolean properties one would use `null`, `true` or `false`.
-
----
-
-#### [&laquo; Reference](reference)
