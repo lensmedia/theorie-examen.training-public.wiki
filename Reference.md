@@ -18,13 +18,16 @@ _note: most of these are not required, because of that the most common are marke
 	- [/v1/tokens/{token}/validate](tokens-validate) &mdash; Get validation state for a specific token (is this token valid, right now).
 
 ## Notes
+
 Each of those pages follow the following format:
 
-### `URL` _&mdash; The location for the request._
+A description.
+
+`URL` _&mdash; The location for the request._
 
 - Method _&mdash; The request method required for this end point._
-- Paginated _&mdash; Is this resource divided into multiple pages (where needed) (see [pagination details](pagination.md) for more information)._
-- Supports Filtering _&mdash; Does this end point support filtering/ searching (see [filtering details](filter.md) for more information)._
+- Paginated _&mdash; Is this resource divided into multiple pages (where needed) (see [pagination details](pagination) for more information)._
+- Supports Filtering _&mdash; Does this end point support filtering/ searching (see [filtering details](filter) for more information)._
 
 ### Response
 
