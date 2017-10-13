@@ -89,7 +89,3 @@ Property | Value type | Details
 **limit** | `int` | The maximum amount of results on each page.
 **count** | `int` | The actual amount of results.
 **total** | `int` | The total count of results (across all pages).
-
----
-
-#### [&laquo; Reference](reference)
