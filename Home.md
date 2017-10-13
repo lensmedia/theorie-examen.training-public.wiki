@@ -1,25 +1,20 @@
-# Introduction
-The main purpose of this project is to provide an interface for requesting access and using it to interact with our assessment application.
+## Introduction
 
-## Project Sections
-There are three major sections in this project that can be referenced to, they are:
+The main purpose of the complete project is for end users to take assessments using our javascript application, however this application is protected and certaint actions have to be taken to get it to work. This documentation explains how to plugin at our side to eventually fully automate all of that.
 
-### API
-A REST API used to list assessments, request tokens, etc. These tokens are access codes required for a user to successfully run an assessment.
+This documentation is mainly for developers however the first few pages are useful for anyone who broadly would like to know how our system works, technical terms do pop up here and there though.
 
-### Secured
-Our secured area is, for the most part, a graphical representation of our API. One can see a list of all available assessments, see token transactions etc.
-
-### Web
-This is what we call the area where our assessments run its course, this happens on our server. It is not possible to run/ integrate this project locally due to security reasons.
-
-The assessment playback application is completely javascript and is written with the use of jQuery. Therefore a minimum of IE9+ is required to run it. However, it is still recommended to use any of the self-updating browsers with the latest snuffs like Chrome, Firefox, etc. to run our application. But we strife and try to have the same browser support as what jQuery can run (see https://jquery.com/browser-support/ for details).
-
-Also even though eventually there will be a mobile app for this, this application is a responsive design and should adapt to any device.
+If you are a first time reader it is recommended to navigate this documentation and continue reading using the links at the bottom of the page this should take you all the way.
 
 ## Issues
+
 ### Technical Issues
-If you experience any technical issues it is preffered that you report them here on [github issues](../issues/), if for some reason this is not possible send an email to [Jenne van der Meer](mailto:j.vandermeer@lensmedia.nl).
+
+If you experience any technical issues it is preferred that you report them on our [GitHub issues](../issues). This is also the place for feature requests or anything else that seems out of place/ incorrect (including things in this documentation). If for some reason you are not able to use GitHub it is possible to send an email to [Jenne van der Meer](mailto:j.vandermeer@lensmedia.nl).
 
 ### Content Issues
-Issues about assessment content, availability and quality can also be reported here using [github issues](../issues/) or by contacting [Peter Somers](mailto:p.somers@lensmedia.nl).
+Issues about assessment content, availability and quality can also be reported using [GitHub issues](../issues) or by contacting [Peter Somers](mailto:p.somers@lensmedia.nl).
+
+---
+
+#### [Getting started &raquo;](getting-started.md)
