@@ -93,7 +93,3 @@ Property | Value type | Details
 ## Notes
 
 - tokens.state is an associative array of [token states](token-states) as key, however the serializer has some issues with just having the '0' index. Therefor when there are just valid tokens in the results it is serialized as an array, but when there is something else it turns into an object. However in PHP when using `json_decode(..., true)` to force an array result one could just use `$result[$stateKey]` to get the proper name.
-
----
-
-#### [&laquo; Reference](reference)
