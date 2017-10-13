@@ -92,7 +92,3 @@ Property | Value type | Details
 
 - There are currently only assessments supporting `nl` locale.
 - Categories are not embedded but a full list can be retrieved see [assessment category](assessment-categories).
-
----
-
-#### [&laquo; Reference](reference)
