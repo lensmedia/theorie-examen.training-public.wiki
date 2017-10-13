@@ -1,5 +1,3 @@
-## Introduction
-
 The main purpose of the complete project is for end users to take assessments using our javascript application, however this application is protected and certaint actions have to be taken to get it to work. This documentation explains how to plugin at our side to eventually fully automate all of that.
 
 This documentation is mainly for developers however the first few pages are useful for anyone who broadly would like to know how our system works, technical terms do pop up here and there though.
