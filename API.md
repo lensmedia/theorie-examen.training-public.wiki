@@ -19,7 +19,3 @@ The first thing anyone would probably want is to see a list of all available ass
 For that we can simply run a GET request to [`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments). And to see previous transactions, you guessed it [`https://api.theorie-examen.training/v1/transactions`](https://api.theorie-examen.training/v1/transactions).
 
 Both will return a paginated response with the available assessments.
-
----
-
-#### [&laquo; Procedure](procedure) |  [API Reference &raquo;](reference)
