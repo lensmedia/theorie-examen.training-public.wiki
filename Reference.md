@@ -27,7 +27,7 @@ A description.
 
 - Method _&mdash; The request method required for this end point._
 - Paginated _&mdash; Is this resource divided into multiple pages (where needed) (see [pagination details](pagination) for more information)._
-- Supports Filtering _&mdash; Does this end point support filtering/ searching (see [filtering details](filter) for more information)._
+- Supports Filtering _&mdash; Does this end point support filtering/ searching (see [filtering details](filtering) for more information)._
 
 ### Response
 
