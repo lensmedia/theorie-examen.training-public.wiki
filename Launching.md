@@ -23,7 +23,7 @@ The form method can be both POST and GET however POST is prefered as it avoids t
 
 ##### 1. Assessment
 
-The assessment argument has the value of the assessment ID you wish to play, these [can be found using our API](api-assessment-list).
+The assessment argument has the value of the assessment ID you wish to play, these [can be found using our API](assessment-list).
 
 ##### 2. Token
 
