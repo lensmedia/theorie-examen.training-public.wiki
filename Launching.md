@@ -35,6 +35,37 @@ For affiliate we implemented callback urls, these URL's are used to guide the us
 
 Once a user successfully completes his assessment analytics data (and [custom data](#32-data)) is sent back to this url. Note that [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) has to be enabled as it is posted from our domain (should always be `theorie-examen.training`) back to yours.
 
+An example of what is returned (sent as post request) in JSON is:
+```JavaScript
+{
+    "mapped_score": "65",
+    "achieved_score": "27",
+    "passed": "false",
+    "subject_errors": {
+        "JG": "15",
+        "KG": "4",
+        "Q": "1",
+        "A": "1",
+        "Z": "1",
+        "G": "1",
+        "U": "2",
+        "X": "1",
+        "O": "1",
+        "K": "2",
+        "W": "1",
+        "Y": "1",
+        "C": "1",
+        "M": "4",
+        "T": "1",
+        "N": "1",
+        "J": "1"
+    },
+    "data": {
+        "custom_analytics_callback_userid": "this_is_a_bad_user_id"
+    }
+}
+```
+
 ###### 3.1.2. Success
 
 When a user successfully finishes  and closes an assessment he is redirected to this URL.
