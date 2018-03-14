@@ -69,7 +69,7 @@ Supports Filtering | `Yes`
                 "demo": false
             },
 
-			...
+            ...
 
         ]
     }
