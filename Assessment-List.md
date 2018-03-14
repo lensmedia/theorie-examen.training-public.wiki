@@ -44,7 +44,8 @@ Supports Filtering | `Yes`
                     "Verkeerskennis en -inzicht"
                 ],
                 "locale": "nl",
-                "audio": true
+                "audio": true,
+                "demo": true
             },
             {
                 "_links": {
@@ -64,7 +65,8 @@ Supports Filtering | `Yes`
                     "Verkeerskennis en -inzicht"
                 ],
                 "locale": "nl",
-                "audio": true
+                "audio": true,
+                "demo": false
             },
 
 			...
@@ -87,6 +89,7 @@ Property | Value type | Details
 **chapters** | `string[]` | An array of chapters in the assessment (can be empty)
 **locale** | `string` | ISO 639-1 format language (nl, en)
 **audio** | `boolean` | True if this assessment contains audio (user can enable audio to read out text)
+**demo** | `boolean` | True if this assessment can be run by using the token `demo`
 
 ## Notes
 
