@@ -34,7 +34,7 @@ Supports Filtering | `Yes`
                 "id": 2,
                 "title": "Examen 1",
                 "description": null,
-                "image": "//theorie-examen.dev/assessment/2/thumbnail.jpeg",
+                "image": "//theorie-examen.training/assessment/2/thumbnail.jpeg",
                 "categories": [
                     1
                 ],
