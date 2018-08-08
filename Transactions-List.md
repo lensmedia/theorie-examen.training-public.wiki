@@ -1,4 +1,4 @@
-Returns a [paginated](pagination) array of all previous transactions.
+Returns an array of all previous transactions.
 
 [`https://api.theorie-examen.training/v1/transactions`](https://api.theorie-examen.training/v1/transactions)
 
@@ -12,23 +12,6 @@ Supports Filtering | `Yes`
 
 ```JavaScript
 {
-    "_links": {
-        "self": {
-            "href": "/v1/transactions"
-        },
-        "first": {
-            "href": "/v1/transactions"
-        },
-        "next": {
-            "href": "/v1/transactions?page=2"
-        },
-        "last": {
-            "href": "/v1/transactions?page=2"
-        }
-    },
-    "limit": 25,
-    "count": 25,
-    "total": 31,
     "_embedded": {
         "transactions": [
             {
