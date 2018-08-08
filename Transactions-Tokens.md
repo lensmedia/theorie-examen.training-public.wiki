@@ -1,37 +1,16 @@
-Returns a [paginated](pagination.md) array of all tokens belonging to a specific transaction.
+Returns an array of all tokens belonging to a specific transaction.
 
 [`https://api.theorie-examen.training/v1/transactions/{id}/tokens`](https://api.theorie-examen.training/v1/transactions/{id}/tokens)
 
 |||
 -|-
 Method | `GET`
-Paginated | `Yes`
 Supports Filtering | `Yes`
 
 ## Response
 
 ```JavaScript
 {
-    "_links": {
-        "self": {
-            "href": "/v1/transactions/67/tokens"
-        },
-        "first": {
-            "href": "/v1/transactions/67/tokens"
-        },
-        "next": {
-            "href": "/v1/transactions/67/tokens?page=2"
-        },
-        "last": {
-            "href": "/v1/transactions/67/tokens?page=3"
-        },
-        "transaction": {
-            "href": "/v1/transactions/67"
-        }
-    },
-    "limit": 100,
-    "count": 100,
-    "total": 250,
     "_embedded": {
         "transaction": {
             "_links": {
