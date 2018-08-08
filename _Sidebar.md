@@ -19,6 +19,5 @@ Main Pages:
 			- [Validate](tokens-validate)
 
 Additional Pages:
-- [Pagination](pagination)
 - [Filtering](filtering)
 - [Token States](token-states)
