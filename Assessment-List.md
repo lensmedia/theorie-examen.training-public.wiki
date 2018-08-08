@@ -5,7 +5,6 @@ Returns an array of all available assessments.
 |||
 -|-
 Method | `GET`
-Paginated | `Yes`
 Supports Filtering | `Yes`
 
 ## Response
