@@ -1,4 +1,4 @@
-Returns a [paginated](pagination) array of all available assessments.
+Returns an array of all available assessments.
 
 [`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments)
 
@@ -13,16 +13,10 @@ Supports Filtering | `Yes`
 ```JavaScript
 {
     "_links": {
-        "self": {
-            "href": "/v1/assessments"
-        },
         "categories": {
             "href": "/v1/assessments/categories"
         }
     },
-    "limit": 25,
-    "count": 4,
-    "total": 4,
     "_embedded": {
         "assessments": [
             {
