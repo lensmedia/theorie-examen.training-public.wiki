@@ -5,7 +5,6 @@ Returns an array of all previous transactions.
 |||
 -|-
 Method | `GET`
-Paginated | `Yes`
 Supports Filtering | `Yes`
 
 ## Response
