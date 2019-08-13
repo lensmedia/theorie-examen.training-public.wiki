@@ -1,6 +1,6 @@
 Returns a single token and its associated transaction.
 
-`GET` [`https://theorie-examen.training/api/v1/tokens/{token}`](https://theorie-examen.training/api/v1/tokens/{token})
+`GET https://theorie-examen.training/api/v1/tokens/{token}`
 
 ## Response
 
