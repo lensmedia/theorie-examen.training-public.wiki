@@ -2,7 +2,7 @@ The general procedure about what is required for eventually an end user to succe
 
 ### 1. Get a token
 
-The first thing we need is to get a token. A token is a 32 character long hex (a-f, 0-9) code that grants access to play an assessment. These can be generated with our API see the [Transactions generate documentation](api-transactions-generate).
+The first thing we need is to get a token. A token is a 32 character long hex (a-f, 0-9) code that grants access to play an assessment. These can be generated with our API see the [Tokens generate documentation](tokens-generate).
 
 ### 2. Launch
 
