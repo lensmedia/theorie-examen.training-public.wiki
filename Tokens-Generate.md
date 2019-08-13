@@ -9,15 +9,11 @@ Returns a new transaction with the specified amount of tokens. If no amount is s
     "id": 40,
     "tokens": [
         {
-            "id": 636,
             "token": "7a789977b26f403ea8177fe301cb24ef"
         },
         {
-            "id": 637,
             "token": "adc06c5d0a26429c81c3061a472bfee4"
         },
-        {
-            "id": 638,
             "token": "35e5402c3279475db828b05ecf1334fd"
         },
 
