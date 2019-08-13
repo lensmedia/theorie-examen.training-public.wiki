@@ -1,3 +1,11 @@
-The first thing anyone would probably want is to see a list of all available assessments so the user or you can pick which one he would like to use.
+# API
+Our api has three commonly used end points.
 
-For that we can simply run a GET request to [`https://theorie-examen.training/v1/api/assessments`](https://theorie-examen.training/api/v1/assessments).
+## Categories
+Used to get a list of categories available (these generally are divers license types (A, AM, B (motorbike, moped, car)). See our [categories](categories) reference for details.
+
+## Assessments
+Getting a list of all available assessments. These can be used so a user can select one they prefer. See [assessments](assessments) reference for details.
+
+## Generate Tokens
+And generating tokens. See our [tokens-generate](tokens-generate) reference.
