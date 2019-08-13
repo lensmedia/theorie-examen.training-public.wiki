@@ -147,3 +147,5 @@ informing the user where the close application button is.
 <input type="hidden" name="tooltip[close]"
     value="Press this button to close your assessment and continue." />
 ```
+
+If at some point your missing a feature/ find a bug please use the GitHub issue tracker for this repository.
