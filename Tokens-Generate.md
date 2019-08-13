@@ -1,57 +1,29 @@
-Returns a new transaction with the specified amount of tokens. If no amount is specified ([`https://api.theorie-examen.training/v1/transactions/generate`](https://api.theorie-examen.training/v1/transactions/generate)) the default of 1 token is returned. Though this value is not set in stone so you might want to specify the amount anyways just to make it static.
+Returns a new transaction with the specified amount of tokens. If no amount is specified ([`https://theorie-examen.training/api/v1/tokens/generate`](https://theorie-examen.training/api/v1/tokens/generate)) the default of 1 token is returned. Though this value is not set in stone so you might want to specify the amount anyways just to make it static.
 
-[`https://api.theorie-examen.training/v1/transactions/generate/{amount}`](https://api.theorie-examen.training/v1/transactions/generate/{amount})
-
-|||
--|-
-Method | `GET`
-Paginated | `No`
-Supports Filtering | `No`
-
-### Why transactions
-
-We chose transactions instead of loose tokens so eventually we could realize things like package deals etc.
-
-But it can be useful even without that, you could work in batches and just track the tokens locally to limit the required amount of interactions with our API.
+`GET` [`https://theorie-examen.training/api/v1/tokens/generate/{amount}`](https://theorie-examen.training/api/v1/tokens/generate/{amount})
 
 ## Response
 
 ```JavaScript
 {
-    "_links": {
-        "self": {
-            "href": "/v1/transactions/98"
+    "id": 40,
+    "tokens": [
+        {
+            "id": 636,
+            "token": "7a789977b26f403ea8177fe301cb24ef"
         },
-        "tokens": {
-            "href": "/v1/transactions/98/tokens"
+        {
+            "id": 637,
+            "token": "adc06c5d0a26429c81c3061a472bfee4"
         },
-        "transactions": {
-            "href": "/v1/transactions"
-        }
-    },
-    "id": 98,
-    "timestamp": 1507885475,
-    "tokens": {
-        "total": 1
-    },
-    "_embedded": {
-        "tokens": [
-            [
-                {
-                    "_links": {
-                        "self": {
-                            "href": "/v1/tokens/b3263239bebfef8cba08df286bf5b8ae"
-                        },
-                        "validate": {
-                            "href": "/v1/tokens/b3263239bebfef8cba08df286bf5b8ae/validate"
-                        }
-                    },
-                    "token": "b3263239bebfef8cba08df286bf5b8ae",
-                    "state": 0
-                }
-            ]
-        ]
-    }
+        {
+            "id": 638,
+            "token": "35e5402c3279475db828b05ecf1334fd"
+        },
+
+        ...
+
+    ]
 }
 ```
 
@@ -61,14 +33,11 @@ But it can be useful even without that, you could work in batches and just track
 
 Property | Value type | Details
 -|-|-
-**id** | `int`
-**timestamp** | `int` | [Unix timestamp](https://en.wikipedia.org/wiki/Unix_time) of when this transaction was created, based on timezone.
-**tokens.total** | `int` | The total amount of tokens in this transaction.
+**id** | `int` | Transaction ID.
+**tokens** | [`Token[]`](#token)
 
-### Tokens[]
+### Token
 
 Property | Value type | Details
 -|-|-
-**token** | `string` | A 32 character long hex string (a-f, 0-9).
-**state** | `int` | The [token state](token-states).
-**transaction** | `int` | Associated transaction ID.
+**token** | `string` | A UUID V4, 32 character long hex string (a-f, 0-9).
