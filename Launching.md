@@ -6,7 +6,7 @@ In this document the possibilities are outlined (this is also noted with comment
 
 ## Launching an assessment
 
-To view our JS application you need a valid token, this can be generated in our [secured area](https://secured.theorie-examen.training) or through our API.
+To view our JS application you need a valid token these can be generated using our API.
 
 The assessment is by ID, if you just want to test use the default value of 2 this one will always be available (even on developer/ test accounts). For now all assessments are also available to test accounts but this will be limited in the future.
 
@@ -16,7 +16,7 @@ The assessment is by ID, if you just want to test use the default value of 2 thi
 
 The form action is the assessment playback location and should be `https://theorie-examen.training`
 
-The form method can be both POST and GET however POST is prefered as it avoids tinkering with values in the address bar.
+The form method can be both POST and GET however POST is preferred as it avoids tinkering with values in the address bar.
 
 #### 1. Assessment
 
@@ -82,6 +82,10 @@ Additional data can be specified in this as array format. This data will be sent
 
 Additional stylesheets can be loaded during the playback of our assessment. These can be used to override our styles. However note that the sheets are not developed with this in mind and some changes can be very tedious to do properly. But if there is a real need for this contact us and maybe we can work something out for sharing the original [Sass](http://sass-lang.com/) source files, or at least none minified versions of our css files.
 
+##### 3.4 GTM
+
+You can also send along a Google Tag Manager id if you would like to do some cross domain tracking.
+
 ### Example
 
 All in all an example of something you as an affiliate would use could look like:
@@ -96,13 +100,13 @@ All in all an example of something you as an affiliate would use could look like
 			value="a23a873f8547141bc7b0247b2c3ff448" />
 
 		<input type="hidden" name="affiliate[callback][analytics]"
-			value="http://my-affiliate-website.com/log-analytics" />
+			value="https://my-affiliate-website.com/log-analytics" />
 
 		<input type="hidden" name="affiliate[callback][success]"
-			value="http://my-affiliate-website.com/assessment_success.html" />
+			value="https://my-affiliate-website.com/assessment_success.html" />
 
 		<input type="hidden" name="affiliate[callback][error]"
-			value="http://my-affiliate-website.com/assessment_error.html" />
+			value="https://my-affiliate-website.com/assessment_error.html" />
 
 		<input type="hidden" name="affiliate[data][user_id]"
 			value="42" />
@@ -111,9 +115,35 @@ All in all an example of something you as an affiliate would use could look like
 			value="Life, the universe and everything." />
 
 		<input type="hidden" name="affiliate[stylesheets][]"
-			value="//my-affiliate-website.com/assets/assessment-style.css" />
+			value="https://my-affiliate-website.com/assets/assessment-style.css" />
+
+		<input type="hidden" name="affiliate[gtm]"
+			value="GTM-HELLOWD" />
 
 		<button>Begin</button>
 	</form>
 </html>
+```
+
+### A few extra 'undocumented' documented options are:
+
+These allow you to change the color of our timer graphic as these
+are drawn with javascript on a canvas.
+
+```html
+<input type="hidden" name="canvas_timer_colors[background]"
+    value="#fff" />
+
+<input type="hidden" name="canvas_timer_colors[text]"
+    value="#006591" />
+
+<input type="hidden" name="canvas_timer_colors[accent]"
+    value="#428bca" />
+```
+
+This one allows for a popup to show up when completing an assessment
+informing the user where the close application button is.
+```html
+<input type="hidden" name="tooltip[close]"
+    value="Press this button to close your assessment and continue." />
 ```
