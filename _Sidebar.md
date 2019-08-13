@@ -12,7 +12,7 @@ Introduction:
 - Assessments
     - [**List**](assessments-list)
 - Tokens
-    - [Generate](tokens-generate)
+    - [**Generate**](tokens-generate)
     - [Show](tokens-show)
 - Transactions
     - [List](transactions-list)
