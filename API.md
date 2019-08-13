@@ -1,4 +1,3 @@
-# API
 Our api has three commonly used end points.
 
 ## Categories
