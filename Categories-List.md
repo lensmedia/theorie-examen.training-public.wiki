@@ -1,12 +1,6 @@
 Returns an array of all categories, these can be recursive. However they are sorted in a way that if you loop through it the current parent should have already been processed.
 
-[`https://api.theorie-examen.training/v1/assessments/categories`](https://api.theorie-examen.training/v1/assessments/categories)
-
-|||
--|-
-Method | `GET`
-Paginated | `No`
-Supports Filtering | `No`
+`GET` [`https://theorie-examen.training/api/v1/categories`](https://theorie-examen.training/api/v1/categories)
 
 ## Response
 
