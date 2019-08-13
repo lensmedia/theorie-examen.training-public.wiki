@@ -1,6 +1,6 @@
-Returns a new transaction with the specified amount of tokens. If no amount is specified ([`https://theorie-examen.training/api/v1/tokens/generate`](https://theorie-examen.training/api/v1/tokens/generate)) the default of 1 token is returned. Though this value is not set in stone so you might want to specify the amount anyways just to make it static.
+Returns a new transaction with the specified amount of tokens. If no amount is specified (`https://theorie-examen.training/api/v1/tokens/generate`) the default of 1 token is returned. Though this value is not set in stone so you might want to specify the amount anyways just to make it static.
 
-`GET` [`https://theorie-examen.training/api/v1/tokens/generate/{amount}`](https://theorie-examen.training/api/v1/tokens/generate/{amount})
+`GET https://theorie-examen.training/api/v1/tokens/generate/{amount}`
 
 ## Response
 
