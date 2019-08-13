@@ -20,7 +20,7 @@ The token stops working the moment a user finishes the assessment. There is a pa
 
 ### 5. End user presses the close button
 
-When a user decides to close the application (there is a specific exit button in the application) the user is returned to page as set in our launch options (as defined by the [success url option at launch](launching#312-success)).
+When a user decides to close the application (there is a specific exit button in the application) the user is returned to page as set in our launch options [success url](launching#312-success)).
 
 ## Technical Implementations
 
