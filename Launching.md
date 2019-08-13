@@ -1,4 +1,4 @@
-For reference and testing I have left one of my development [test page](https://theorie-examen.training/test) online.
+For reference and testing I have left one of my development [test pages](https://theorie-examen.training/test) online.
 
 This can be used with a valid token (2nd input) to launch a specific assessment. The page source is also how you as an affiliate would send a user from the affiliate side to our assessment playback page with all the data we need.
 
