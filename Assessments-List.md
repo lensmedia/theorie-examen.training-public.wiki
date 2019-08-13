@@ -1,11 +1,6 @@
 Returns an array of all available assessments.
 
-[`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments)
-
-|||
--|-
-Method | `GET`
-Supports Filtering | `Yes`
+`GET` [`https://api.theorie-examen.training/v1/assessments`](https://api.theorie-examen.training/v1/assessments)
 
 ## Response
 
