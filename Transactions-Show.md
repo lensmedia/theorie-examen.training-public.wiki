@@ -30,7 +30,7 @@ Property | Value type | Details
 -|-|-
 **id** | `int`
 **created_at** | `int` | String with the ISO 8601 time and date of when the transaction was created.
-**tokens** | `Token[]`
+**tokens** | [`Token[]`](#token)
 
 ### Token
 
