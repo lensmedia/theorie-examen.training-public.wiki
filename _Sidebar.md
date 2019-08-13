@@ -1,4 +1,4 @@
-Main Pages:
+Introduction:
 - [Home](home)
 - [Getting Started](getting-started)
 - [Procedure](procedure)
