@@ -6,7 +6,7 @@ The first thing we need is to get a token. A token is a 32 character long hex (a
 
 ### 2. Launch
 
-We need to know what token will be used (and other options). For this we accept requests on our Web url (https://theorie-examen.training). If the proper values are given the assessment is launched. If for some reason access is denied the user is either sent back to a specific URL or to the referrer URL. Or if neither than an error is displayed.
+We need to know what token will be used (and other options). For this we accept requests on our Web url (https://theorie-examen.training). If the proper values are given the assessment is launched. If for some reason access is denied the user is either sent back to a [specific error URL](launching#313-error) or to the referrer URL. Or if neither than an error is displayed.
 
 For details on how to implement this and what is possible read our [launching](launching) page that explains the technical details.
 
