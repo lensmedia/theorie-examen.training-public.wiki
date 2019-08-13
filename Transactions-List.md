@@ -1,6 +1,6 @@
 Returns an array of all previous transactions, this.. Should not be used.
 
-`GET` [`https://theorie-examen.training/v1/api/transactions`](https://theorie-examen.training/v1/api/transactions)
+`GET https://theorie-examen.training/v1/api/transactions`
 
 ## Response
 
