@@ -5,41 +5,32 @@ Returns an array of all categories, these can be recursive (they are not at the 
 ## Response
 
 ```JavaScript
-{
-    "_links": {
-        "assessments": {
-            "href": "/v1/assessments"
-        }
+[
+    {
+        "id": 1,
+        "title": "B",
+        "description": "Personenauto",
+        "image": null,
+        "parent": null,
+        "priority": 1
     },
-    "_embedded": {
-        "categories": [
-            {
-                "id": 4,
-                "title": "Theorie",
-                "description": null,
-                "parent": null
-            },
-            {
-                "id": 2,
-                "title": "A",
-                "description": null,
-                "parent": 4
-            },
-            {
-                "id": 3,
-                "title": "AM",
-                "description": null,
-                "parent": 4
-            },
-            {
-                "id": 1,
-                "title": "B",
-                "description": null,
-                "parent": 4
-            }
-        ]
+    {
+        "id": 2,
+        "title": "A",
+        "description": "Motorfiets",
+        "image": null,
+        "parent": null,
+        "priority": 2
+    },
+    {
+        "id": 3,
+        "title": "AM",
+        "description": "Bromfiets",
+        "image": null,
+        "parent": null,
+        "priority": 3
     }
-}
+]
 ```
 
 ## Models and Properties
@@ -50,8 +41,10 @@ Property | Value type | Details
 **id** | `int`
 **title** | `string`
 **description** | `string\|null`
+**image** | `string\|null` | Thumbnail image for this category.
 **parent** | `int\|null` | The ID of the parent category.
+**priority** | `int` | Sorting priority.
+
 
 ## Notes
-
 - A single assessment can have multiple (or even no) categories assigned to it.
