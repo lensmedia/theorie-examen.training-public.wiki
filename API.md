@@ -1,4 +1,4 @@
-Our api has three commonly used end points.
+Our api has three commonly used end points, for all end points see our reference list on the side.
 
 ## Categories
 Used to get a list of categories available (these generally are divers license types (A, AM, B (motorbike, moped, car)). See our [categories](categories) reference for details.
