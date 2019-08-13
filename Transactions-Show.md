@@ -1,6 +1,6 @@
 Returns a single transaction.
 
-`GET` [`https://theorie-examen.training/api/v1/transactions/{id}`](https://theorie-examen.training/api/v1/transactions/{id})
+`GET` https://theorie-examen.training/api/v1/transactions/{id}
 
 ## Response
 
