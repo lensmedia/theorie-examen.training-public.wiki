@@ -1,6 +1,6 @@
 Returns an array of all available assessments.
 
-`GET` [`https://theorie-examen.training/api/v1/assessments`](https://theorie-examen.training/api/v1/assessments)
+`GET https://theorie-examen.training/api/v1/assessments`
 
 ## Response
 
