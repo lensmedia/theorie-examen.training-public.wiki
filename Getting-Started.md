@@ -2,6 +2,8 @@ There are three major sections in this project called _API_, _Secured_ and _Web_
 
 Our _API_ and _Secured_ section are protected with a username and password. Our secured section has a login form and our _API_ uses _Basic Authentication_. Our _Web_ section requires a valid token for playback that is passed in another way (just continue reading..).
 
+*note: While developing our test environment can be used for any of the URL's by prefixing it with `test`, eg: `https://test.theorie-examen.training/api/v1/`.*
+
 ## Secured
 > [https://theorie-examen.training/secured](https://theorie-examen.training/secured)
 
