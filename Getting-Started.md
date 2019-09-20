@@ -27,4 +27,4 @@ The assessment playback application (itec, internet theory exam center) is compl
 
 *note: version 2 of itec is in the making and will drop jquery and make the switch to vue, the version constraint is also bumped up to ie11 (preferably at least edge - as we are using flexbox and various newer js techniques). However version 2 will have feature detection and notify people if they don't have something. DO NOTE that when they get to our system a token is already used (and possibly payed for), for a set of feature detection used by us you can download [this Modernizr](https://modernizr.com/download/?-bloburls-canvas-cookies-csspointerevents-csstransforms-flexbox-inlinesvg-localstorage-webaudio-xhrresponsetypearraybuffer-setclasses-cssclassprefix:modernizr-) build.*
 
-Also even though eventually there will be a mobile app for this, this application is a responsive design and should adapt to any device format. Including support for retina displays (higher resolution images).
+This application is responsive and should adapt to any device format. Including support for retina displays (higher resolution images).
