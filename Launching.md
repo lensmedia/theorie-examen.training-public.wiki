@@ -35,7 +35,7 @@ For affiliate we implemented callback urls, these URL's are used to guide the us
 
 Once a user successfully completes his assessment analytics data (and [custom data](#32-data)) is sent back to this url. Note that [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) has to be enabled as it is posted from our domain (should always be `test.theorie-examen.training` or `theorie-examen.training`) back to yours.
 
-*note* if this url is provided and the request fails the user is thrown out of the application and sent towards the [error](#313-error) page.
+***note** if this url is provided and the request fails the user is thrown out of the application and sent towards the [error](#313-error) page.*
 
 An example of what is returned (sent as post request) in JSON is:
 ```JavaScript
