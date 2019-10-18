@@ -86,7 +86,7 @@ Additional stylesheets can be loaded during the playback of our assessment. Thes
 
 ###### 3.3.1 Theming
 
-To create your own colored theme you can fork https://github.com/lensmedia/itec-theme and use our webpack/sass setup to quickly change the colors.
+To create your own color theme you can fork https://github.com/lensmedia/itec-theme and use our webpack/sass setup to quickly change the colors.
 
 ##### 3.4 GTM
 
