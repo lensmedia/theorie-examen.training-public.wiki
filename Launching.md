@@ -80,9 +80,13 @@ If anything fails (authentication, error in our JS application, etc.) or the use
 
 Additional data can be specified in this as array format. This data will be sent back along side with the [analytics data](#311-analytics) POST. This can be used to eg. track what analytics data belongs to what user, etc.
 
-##### 3.3. Stylesheets
+##### 3.3 Stylesheets
 
 Additional stylesheets can be loaded during the playback of our assessment. These can be used to override our styles. However note that the sheets are not developed with this in mind and some changes can be very tedious to do properly. But if there is a real need for this contact us and maybe we can work something out for sharing the original [Sass](http://sass-lang.com/) source files, or at least none minified versions of our css files.
+
+###### 3.3.1 Theming
+
+To create your own colored theme you can fork https://github.com/lensmedia/itec-theme and use our webpack/sass setup to quickly change the colors.
 
 ##### 3.4 GTM
 
