@@ -35,6 +35,8 @@ For affiliate we implemented callback urls, these URL's are used to guide the us
 
 Once a user successfully completes his assessment analytics data (and [custom data](#32-data)) is sent back to this url. Note that [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) has to be enabled as it is posted from our domain (should always be `test.theorie-examen.training` or `theorie-examen.training`) back to yours.
 
+*note* if this url is provided and the request fails the user is thrown out of the application and sent towards the [error](#313-error) page.
+
 An example of what is returned (sent as post request) in JSON is:
 ```JavaScript
 {
@@ -68,11 +70,11 @@ An example of what is returned (sent as post request) in JSON is:
 
 ###### 3.1.2. Success
 
-When a user successfully finishes  and closes an assessment he is redirected to this URL.
+When a user successfully finishes and closes an assessment he is redirected to this URL.
 
 ###### 3.1.3. Error
 
-If anything fails (authentication, error in our JS application, etc.) the user is redirected to this URL. This URL is also triggered when the analytics data POST on our side gets an error response code. However in a perfect world this page should never be visible, but if for some reason something does fail the user doesn't end up in an application with an error state.
+If anything fails (authentication, error in our JS application, etc.) or the users closes the assessment before completing it, the user is redirected to this URL. This URL is also triggered when the analytics data POST on our side gets an error response code.
 
 ##### 3.2. Data
 
@@ -123,29 +125,6 @@ All in all an example of something you as an affiliate would use could look like
 		<button>Begin</button>
 	</form>
 </html>
-```
-
-### A few extra 'undocumented' documented options are:
-
-These allow you to change the color of our timer graphic as these
-are drawn with javascript on a canvas.
-
-```html
-<input type="hidden" name="canvas_timer_colors[background]"
-    value="#fff" />
-
-<input type="hidden" name="canvas_timer_colors[text]"
-    value="#006591" />
-
-<input type="hidden" name="canvas_timer_colors[accent]"
-    value="#428bca" />
-```
-
-This one allows for a popup to show up when completing an assessment
-informing the user where the close application button is.
-```html
-<input type="hidden" name="tooltip[close]"
-    value="Press this button to close your assessment and continue." />
 ```
 
 If at some point your missing a feature/ find a bug please use the GitHub issue tracker for this repository.
