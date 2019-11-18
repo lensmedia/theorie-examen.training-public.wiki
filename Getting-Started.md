@@ -24,5 +24,6 @@ _Details about how to use and work with our API can be found in our [API documen
 This is what we call the section where our assessments run its course, this happens on our server. It is not possible to run/ integrate this project locally due to automatic updates/ copyright and security reasons.
 
 The assessment playback application (itec, internet theory exam center) is completely javascript and is written with the use of VueJS. To see if a user can run an assessment you can use feature detection and notify people if they don't have something. DO NOTE that when they get to our system a token is already used (and possibly payed for), for a set of feature detection used by us you can download [this Modernizr](https://modernizr.com/download/?-atobbtoa-bloburls-canvas-csspointerevents-csstransforms-flexbox-inlinesvg-localstorage-requestanimationframe-webaudio-xhrresponsetypearraybuffer) build.
+But in general, it should work using Chrome 38+, Firefox, Edge (no IE) or Safari 6+.
 
 This application is responsive and should adapt to any device format. Including support for retina displays (higher resolution images).
