@@ -6,14 +6,14 @@ _note: all URL's will assume a base URL of `https://theorie-examen.training/api/
 
 ## End points
 Categories
-- [**/categories**](categories-list) &mdash; Shows a list of available categories.
+- [**`/categories`**](categories-list) &mdash; Shows a list of available categories.
 
 Assessments
-- [**/assessments**](assessments-list) &mdash; Shows a list of available assessments.
+- [**`/assessments`**](assessments-list) &mdash; Shows a list of available assessments.
 
 Tokens
-- [**/tokens/generate/{quantity}**](tokens-generate) &mdash; Generate a specified (or one) token transaction.
-- [/tokens/{token}](tokens-show) &mdash; Show the details of a single token.
+- [**`/tokens/generate/{quantity}`**](tokens-generate) &mdash; Generate a specified (or one) token transaction.
+- [`/tokens/{token}`](tokens-show) &mdash; Show the details of a single token.
 
 ## Notes
 
