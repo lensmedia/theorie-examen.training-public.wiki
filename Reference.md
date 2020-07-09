@@ -15,10 +15,6 @@ Tokens
 - [**/tokens/generate/{quantity}**](tokens-generate) &mdash; Generate a specified (or one) token transaction.
 - [/tokens/{token}](tokens-show) &mdash; Show the details of a single token.
 
-Transactions
-- [/transactions](transactions-list) &mdash; Shows a list of previous transactions.
-- [/transactions/{id}](transactions-show) &mdash; Shows the specified transaction details.
-
 ## Notes
 
 Each of those pages follow the following format:
