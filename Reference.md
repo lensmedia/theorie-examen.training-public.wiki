@@ -17,7 +17,7 @@ Tokens
 
 ## Notes
 
-Each of those pages follow the following format:
+Each of those pages are document using the following format:
 
 A description.
 
