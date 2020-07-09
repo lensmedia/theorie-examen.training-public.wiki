@@ -14,9 +14,6 @@ Introduction:
 - Tokens
     - [**Generate**](tokens-generate)
     - [Show](tokens-show)
-- Transactions
-    - [List](transactions-list)
-    - [Show](transactions-show)
 
 Additional Pages:
 - [Token States](token-states)
