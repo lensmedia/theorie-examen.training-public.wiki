@@ -1,5 +1,3 @@
-# Events (and callbacks)
-
 A user can set up a URL for event hooks so that when said event happens they get a HTTP request call with content.
 
 This can be done by logging in to the secured area (https://test.theorie-examen.training/secured and https://theorie-examen.training/secured) using the same credentials as you use for everything else.
