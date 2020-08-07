@@ -7,7 +7,7 @@ In the menu you can then select the edit account details option which opens the 
 
 * `Event callback URL` This is the URL where when an event triggers the request is sent to, the event name is appended to the request for ease like `someurl?event=token.used`.
 * `Secret code` This is an optional secret code that will be appended to each request to further validate its origin. Resulting in an call to eg: `someurl?event=token.used&secret=very-secret-we-are`.
-* `Ignore these events` If you like you can ignore specific events from the hooks, by default everything is enabled.
+* `Ignore these events` If you like you can ignore specific events from the callbacks, by default everything is enabled.
 
 The request is sent as JSON with the content-type header and JSON as request content body.
 
