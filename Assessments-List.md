@@ -6,7 +6,7 @@ Returns an array of all available assessments.
 
 Returns array of [`Assessment`](models/assessment).
 
-```json
+```js
 [
     {
         "id": 2,
