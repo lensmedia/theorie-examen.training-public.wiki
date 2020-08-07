@@ -4,7 +4,7 @@ Returns a new transaction with the specified amount of tokens. If no amount is s
 
 ## Response
 
-Returns an array of [`Token`](models\tokens) under the tokens root property.
+Returns an array of [`Token`](models/tokens) under the tokens root property.
 
 ```js
 {
