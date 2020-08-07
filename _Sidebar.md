@@ -15,5 +15,10 @@ Introduction:
     - [**Generate**](tokens-generate)
     - [Show](tokens-show)
 
+Models:
+- [`Category`](category)
+- [`Assessment`](assessment)
+- [`Token`](token)
+
 Additional Pages:
 - [Token States](token-states)
