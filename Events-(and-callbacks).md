@@ -26,15 +26,4 @@ Type | Name | Description
 Property | Value type | Details
 -|-|-
 **event** | `string` | The event triggered name.
-**token** | [`Token`](#token) | The affected token instance.
-
-## Token
-
-Property | Value type | Details
--|-|-
-**token** | `string` | A 32 character long hex string (a-f, 0-9)
-**state** | `int` | The [token state](token-states)
-**used_at** | `string\|null` | String with the ISO 8601 time and date of when this token was used
-**used_referrer** | `string\|null` | Referrer URL used when using this token, or null if not available
-**used_for_assessment** | `int\|null` | The assessment ID this token was used for
-**expires_at** | `string\|null` | String with the ISO 8601 time and date of when this token is going to expire/has expired, or null if it has not been used yet
+**token** | [`Token`](token) | The affected token instance.
