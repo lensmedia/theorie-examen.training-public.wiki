@@ -3,6 +3,7 @@ Introduction:
 - [Getting Started](getting-started)
 - [Procedure](procedure)
 - [Launching](launching)
+- [Events (and callbacks)](Events-(and-callbacks))
 - [Api](api)
 
 [Reference](reference):
