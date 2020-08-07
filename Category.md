@@ -1,5 +1,3 @@
-# Category
-
 Property | Value type | Details
 -|-|-
 **id** | `int`
