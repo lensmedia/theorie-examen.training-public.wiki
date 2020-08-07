@@ -47,6 +47,7 @@ Response when checking multiple:
             "used_for_assessment": null,
             "expires_at": null
         },
+        ...
 ```
 
 ## Models and Properties
