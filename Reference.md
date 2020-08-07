@@ -13,7 +13,7 @@ Assessments
 
 Tokens
 - [**`/tokens/generate/{quantity}`**](tokens-generate) &mdash; Generate a specified (or one) token transaction.
-- [`/tokens/{token}`](tokens-show) &mdash; Show the details of a single token.
+- [`/tokens/{token}`](tokens-show) &mdash; Show current details of one or more tokens.
 
 ## Notes
 
