@@ -33,18 +33,7 @@ Returns an array of all categories, these can be recursive (they are not at the 
 ]
 ```
 
-## Models and Properties
-
-### Categories[]
-Property | Value type | Details
--|-|-
-**id** | `int`
-**title** | `string`
-**description** | `string\|null`
-**image** | `string\|null` | Thumbnail image for this category.
-**parent** | `int\|null` | The ID of the parent category.
-**priority** | `int` | Sorting priority.
-
+Returns [`Categories[]`](models/categories)
 
 ## Notes
 - A single assessment can have multiple (or even no) categories assigned to it.
