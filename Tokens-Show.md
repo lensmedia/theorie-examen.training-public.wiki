@@ -7,6 +7,8 @@ To check multiple tokens at once use a comma separated list for `{token}`, eg:
 
 ## Response
 
+Returns a [`Token`](Models-Token) object (or null if not found).
+
 ```JavaScript
 {
     "token": "7a789977b26f403ea8177fe301cb24ef",
@@ -18,7 +20,10 @@ To check multiple tokens at once use a comma separated list for `{token}`, eg:
 }
 ```
 
-Response when checking multiple:
+## Response when checking multiple:
+
+Returns a root object with quantity and an array of [Tokens](Models-Token).
+
 ```JavaScript
 {
     "quantity": 5,
@@ -49,16 +54,3 @@ Response when checking multiple:
         },
         ...
 ```
-
-## Models and Properties
-
-### Token
-
-Property | Value type | Details
--|-|-
-**token** | `string` | A 32 character long hex string (a-f, 0-9)
-**state** | `int` | The [token state](token-states)
-**used_at** | `string\|null` | String with the ISO 8601 time and date of when this token was used
-**used_referrer** | `string\|null` | Referrer URL used when using this token, or null if not available
-**used_for_assessment** | `int\|null` | The assessment ID this token was used for
-**expires_at** | `string\|null` | String with the ISO 8601 time and date of when this token is going to expire/has expired, or null if it has not been used yet
