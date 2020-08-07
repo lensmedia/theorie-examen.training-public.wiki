@@ -4,7 +4,7 @@ Returns an array of all categories, these can be recursive (they are not at the 
 
 ## Response
 
-Returns array of [`Categories`](Category).
+Returns array of [`Category`](Category).
 
 ```js
 [
