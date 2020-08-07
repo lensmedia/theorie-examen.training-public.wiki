@@ -16,9 +16,9 @@ Introduction:
     - [Show](tokens-show)
 
 Models:
-- [`Category`](category)
-- [`Assessment`](assessment)
-- [`Token`](token)
+- [Category](category)
+- [Assessment](assessment)
+- [Token](token)
 
 Additional Pages:
 - [Token States](token-states)
