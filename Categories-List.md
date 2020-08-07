@@ -4,7 +4,9 @@ Returns an array of all categories, these can be recursive (they are not at the 
 
 ## Response
 
-```JavaScript
+Returns array of [`Categories`](models/category).
+
+```js
 [
     {
         "id": 1,
@@ -32,8 +34,6 @@ Returns an array of all categories, these can be recursive (they are not at the 
     }
 ]
 ```
-
-Returns array of [`Categories[]`](models/category).
 
 ## Notes
 - A single assessment can have multiple (or even no) categories assigned to it.
