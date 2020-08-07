@@ -1,4 +1,4 @@
-Return one or more tokens.
+Return the current state of one or more tokens.
 
 `GET https://theorie-examen.training/api/v1/tokens/{token}`
 
