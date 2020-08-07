@@ -1,5 +1,3 @@
-# Assessments
-
 Property | Value type | Details
 -|-|-
 **id** | `int`
