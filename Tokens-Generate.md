@@ -6,7 +6,6 @@ Returns a new transaction with the specified amount of tokens. If no amount is s
 
 ```JavaScript
 {
-    "id": 40,
     "tokens": [
         {
             "token": "7a789977b26f403ea8177fe301cb24ef"
