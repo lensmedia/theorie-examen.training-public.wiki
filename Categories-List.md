@@ -4,7 +4,7 @@ Returns an array of all categories, these can be recursive (they are not at the 
 
 ## Response
 
-Returns array of [`Categories`](models/category).
+Returns array of [`Categories`](Models:-Category).
 
 ```js
 [
