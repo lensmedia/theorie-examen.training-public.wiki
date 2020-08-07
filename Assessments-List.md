@@ -4,7 +4,7 @@ Returns an array of all available assessments.
 
 ## Response
 
-Returns array of [`Assessment`](Models:-Assessment).
+Returns array of [`Assessment`](Assessment).
 
 ```js
 [
