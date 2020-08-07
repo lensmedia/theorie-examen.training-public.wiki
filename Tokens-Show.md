@@ -7,7 +7,7 @@ To check multiple tokens at once use a comma separated list for `{token}`, eg:
 
 ## Response
 
-Returns a [`Token`](Models-Token) object (or null if not found).
+Returns a [`Token`](token) object (or null if not found).
 
 ```JavaScript
 {
@@ -22,7 +22,7 @@ Returns a [`Token`](Models-Token) object (or null if not found).
 
 ## Response when checking multiple:
 
-Returns a root object with quantity and an array of [Tokens](Models-Token).
+Returns a root object with quantity and an array of [`Token`](token).
 
 ```JavaScript
 {
