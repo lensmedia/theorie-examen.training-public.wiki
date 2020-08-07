@@ -29,7 +29,6 @@ Returns a new transaction with the specified amount of tokens. If no amount is s
 
 Property | Value type | Details
 -|-|-
-**id** | `int` | Transaction ID.
 **tokens** | [`Token[]`](#token)
 
 ### Token
