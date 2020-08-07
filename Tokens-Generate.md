@@ -4,7 +4,9 @@ Returns a new transaction with the specified amount of tokens. If no amount is s
 
 ## Response
 
-```JavaScript
+Returns an array of [`Token`](models\tokens) under the tokens root property.
+
+```js
 {
     "tokens": [
         {
@@ -23,16 +25,3 @@ Returns a new transaction with the specified amount of tokens. If no amount is s
 }
 ```
 
-## Models and Properties
-
-### Transaction
-
-Property | Value type | Details
--|-|-
-**tokens** | [`Token[]`](#token)
-
-### Token
-
-Property | Value type | Details
--|-|-
-**token** | `string` | A UUID V4, 32 character long hex string (a-f, 0-9).
