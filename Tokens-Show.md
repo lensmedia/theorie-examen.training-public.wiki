@@ -3,7 +3,7 @@ Return one or more tokens.
 `GET https://theorie-examen.training/api/v1/tokens/{token}`
 
 To check multiple tokens at once use a comma separated list for `{token}`, eg:
-`cb5aa24606c2489b8be466145f16750f,7d3b1d20b23442bbab9d886e594640cf,ba39d6b028774837b88185e023b5d3b4,b0e4d521965d428d8dded49cd8f02792`
+`cb5aa24606c2489b8be466145f16750f,7d3b1d20b23442bbab9d886e594640cf,ba39d6b028774837b88185e023b5d3b4`
 
 ## Response
 
