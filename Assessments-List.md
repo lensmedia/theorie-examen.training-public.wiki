@@ -56,5 +56,5 @@ Returns array of [`Assessment`](Assessment).
 
 ## Notes
 - The results of this array are in preferred order (they are manually ordered by our admins).
-- There are currently only assessments supporting `nl` locale, and therefor also only `ltr` text directions.
+- There are currently only assessments supporting `nl` and `en` locale, and therefor also only `ltr` text directions.
 - Categories are not embedded but a full list can be retrieved see [categories list](categories-list).
