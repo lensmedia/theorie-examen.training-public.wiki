@@ -131,4 +131,10 @@ All in all an example of something you as an affiliate would use could look like
 </html>
 ```
 
+### Debugging
+Since the (example) exams are quite long, we added some "cheat codes" so you don't have to fill out everything. You can type one of these at any moment when the exam UI is loaded:
+* `ik heb geen zin meer` This fills in any unanswered questions as correct.
+* `doe maar wat` This fills out any unanswered question with a random answer.
+* `het is wel goed zo` This just submits the exam with the current answers without having to go through all of the questions.
+
 If at some point your missing a feature/ find a bug please use the GitHub issue tracker for this repository.
