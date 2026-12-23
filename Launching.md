@@ -8,7 +8,7 @@ In this document the possibilities are outlined (this is also noted with comment
 
 To view our JS application you need a valid token these can be generated using our API.
 
-The assessment is by ID, if you just want to test use the default value of 2 this one will always be available (even on developer/ test accounts). For now all assessments are also available to test accounts but this will be limited in the future.
+The assessment is by `uuid` or ID, if you just want to test use the default value of 2 this one will always be available (even on developer/ test accounts). For now all assessments are also available to test accounts but this will be limited in the future.
 
 ### Options
 
@@ -20,7 +20,7 @@ The form method can be both POST and GET however POST is preferred as it avoids 
 
 #### 1. Assessment
 
-The assessment argument has the value of the assessment ID you wish to play, these [can be found using our API](assessments-list).
+The assessment argument has the value of the `uuid` of the assessment you wish to play, these [can be found using our API](assessments-list). The assessment ID is accepted as well.
 
 #### 2. Token
 
@@ -100,7 +100,7 @@ All in all an example of something you as an affiliate would use could look like
 <html>
 	<form action="https://theorie-examen.training" method="POST">
 		<input type="hidden" name="assessment"
-			value="2" />
+			value="5e0c1f6a-3b7d-4c52-9a41-7f2d8e6b1c03" />
 
 		<input type="hidden" name="token"
 			value="a23a873f8547141bc7b0247b2c3ff448" />

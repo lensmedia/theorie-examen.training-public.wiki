@@ -15,7 +15,10 @@ Returns a [`Token`](token) object (or null if not found).
     "state": 0,
     "used_at": "2019-07-03T12:07:41+00:00",
     "used_referrer": "http://test.theorie-examen.training/test,
-    "used_for_assessment": 4,
+    "used_for_assessment": {
+        "id": 4,
+        "uuid": "10b26347-8fdb-4f48-893b-3436e616fba5"
+    },
     "expires_at": "2019-07-03T12:09:41+00:00"
 }
 ```

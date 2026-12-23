@@ -10,6 +10,8 @@ Returns array of [`Assessment`](Assessment).
 [
     {
         "id": 2,
+        "original_id": 2,
+        "uuid": "5e0c1f6a-3b7d-4c52-9a41-7f2d8e6b1c03",
         "title": "Examen 1",
         "description": null,
         "image": "https://test.theorie-examen.training/assessment/2/thumbnail.jpeg",
@@ -24,6 +26,7 @@ Returns array of [`Assessment`](Assessment).
             "Verkeerskennis en -inzicht"
         ],
         "locale": "nl",
+        "country": "NL",
         "text_direction": "ltr",
         "audio": false,
         "demo": false,
@@ -31,6 +34,8 @@ Returns array of [`Assessment`](Assessment).
     },
     {
         "id": 4,
+        "original_id": 4,
+        "uuid": "10b26347-8fdb-4f48-893b-3436e616fba5",
         "title": "Examen 2",
         "description": null,
         "image": "https://test.theorie-examen.training/assessment/4/thumbnail.jpeg",
@@ -44,6 +49,7 @@ Returns array of [`Assessment`](Assessment).
             "Verkeerskennis en -inzicht"
         ],
         "locale": "nl",
+        "country": "NL",
         "text_direction": "ltr",
         "audio": false,
         "demo": false,
